@@ -1,0 +1,50 @@
+{
+  "pipeline_execution_timestamp": "2026-11-29 22:06:38",
+  "model_version": "v1.1.0",
+  "artifact_path": "models/registry\\modelo_autopartes_v1.1.0.pkl",
+  "num_classes": 36,
+  "threshold_tau": 0.5,
+  "monitoring_summary": {
+    "total_requests_audited": 5,
+    "auto_accepted": 3,
+    "manual_review_drift_alerts": 2,
+    "prefilter_blocked_noise": 0
+  },
+  "audit_details": [
+    {
+      "id": "MON-01",
+      "predicted_category": "Automotive",
+      "confidence": 0.9532,
+      "meets_threshold": true,
+      "action": "AUTO_ACCEPTED"
+    },
+    {
+      "id": "MON-02",
+      "predicted_category": "Automotive",
+      "confidence": 0.6995,
+      "meets_threshold": true,
+      "action": "AUTO_ACCEPTED"
+    },
+    {
+      "id": "MON-03",
+      "predicted_category": "All Electronics",
+      "confidence": 0.939,
+      "meets_threshold": true,
+      "action": "AUTO_ACCEPTED"
+    },
+    {
+      "id": "MON-04",
+      "predicted_category": "Home Audio & Theater",
+      "confidence": 0.3188,
+      "meets_threshold": false,
+      "action": "MANUAL_REVIEW_QUEUE"
+    },
+    {
+      "id": "MON-05",
+      "predicted_category": "AMAZON FASHION",
+      "confidence": 0.3273,
+      "meets_threshold": false,
+      "action": "MANUAL_REVIEW_QUEUE"
+    }
+  ]
+}
