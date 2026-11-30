@@ -63,7 +63,7 @@ Solución de **Procesamiento de Lenguaje Natural (NLP)** y **Machine Learning** 
 
 ```bash
 # Levantar el servicio localmente con Docker
-git clone [https://github.com/GibranMF/GPIA_PROYECTO_AZPARTS.git](https://github.com/GibranMF/GPIA_PROYECTO_AZPARTS.git)
-cd GPIA_PROYECTO_AZPARTS
+git clone [https://github.com/GibranMF/GPIA_PROYECTO_AZPARTS.git](https://github.com/GibranMF/GPIA_PROYECTO_AZPARTS_FASE3.git)
+cd GPIA_PROYECTO_AZPARTS_FASE3
 docker build -t clasificador-autopartes:v1 .
 docker run -d -p 8000:8000 --name api-autopartes clasificador-autopartes:v1
